@@ -1,0 +1,49 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+}
+body{
+    background-color: rgb(34, 191, 199);
+    padding-top: 120px;
+
+}
+.sec{
+    background-color: rgb(100, 131, 137);
+    padding: 50px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    box-sizing: border-box;
+}
+.nav{
+    list-style: none;
+    display: flex;
+    justify-content: flex-end;
+    gap: 50px;
+}
+.nav a {
+    color: rgb(1, 5, 5);
+    text-decoration: none;
+    font-weight: bolder;
+}
+.nav a:hover{
+    color:rgb(12, 183, 78);
+}
+.chair{
+    width: 700px;
+    height: 300px;
+    background-color: rgb(11, 71, 143);
+    margin: 0 auto;
+    border-radius: 30px;
+}
+.head1{
+    color: rgb(21, 207, 43);
+    text-align: center;
+    padding-top: 10px;
+}
+.head2{
+    color: rgba(223, 143, 6, 0.366);
+    text-align: center;
+
+}
